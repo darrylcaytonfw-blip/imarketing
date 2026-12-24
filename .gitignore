@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+var/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+coverage/
+.test-data/
+# Pre-existing auxiliary files in the XAMPP folder are not part of this app.
+/database.php
+/components/
+/phpmailer/
+/phpqrcode/
+/vendor/
+.local-tools/

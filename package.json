@@ -1,0 +1,15 @@
+{
+  "name": "imarketing-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "php -S 127.0.0.1:3000 router.php",
+    "setup": "php scripts/setup.php",
+    "migrate": "php scripts/migrate.php",
+    "demo": "php scripts/demo.php",
+    "pages": "php scripts/export-pages.php",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  }
+}

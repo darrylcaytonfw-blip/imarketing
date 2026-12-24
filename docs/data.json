@@ -1,0 +1,258 @@
+{
+    "brand": {
+        "name": "iMarketing",
+        "tagline": "Good strategy. Real momentum.",
+        "description": "A clear direction for every month. Explore our marketing priorities, campaigns, and the progress behind them.",
+        "logo": "",
+        "primary_color": "#5b6b48",
+        "accent_color": "#e9b86a"
+    },
+    "plans": [
+        {
+            "id": 1,
+            "month": 12,
+            "year": 2026,
+            "title": "A season of meaningful connections.",
+            "published_at": "2026-12-24T12:44:59+00:00"
+        }
+    ],
+    "bundles": {
+        "1": {
+            "plan": {
+                "id": 1,
+                "month": 12,
+                "year": 2026,
+                "title": "A season of meaningful connections.",
+                "theme": "Connect. Celebrate. Grow.",
+                "objective": "Bring our community closer through thoughtful stories, useful experiences, and offers that make a difference.",
+                "currency": "PHP",
+                "total_budget_cents": 15000000,
+                "status": "published",
+                "revision": 2,
+                "created_at": "2026-12-24T12:27:36.484Z",
+                "updated_at": "2026-12-24T12:32:36.085Z"
+            },
+            "goals": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "metric_name": "Community reach",
+                    "baseline": 18000,
+                    "target": 35000,
+                    "actual": 28400,
+                    "measurement_source": "Meta Business Suite"
+                },
+                {
+                    "id": 2,
+                    "plan_id": 1,
+                    "metric_name": "Qualified leads",
+                    "baseline": 120,
+                    "target": 250,
+                    "actual": 186,
+                    "measurement_source": "CRM lead report"
+                },
+                {
+                    "id": 3,
+                    "plan_id": 1,
+                    "metric_name": "Email open rate (%)",
+                    "baseline": 24,
+                    "target": 35,
+                    "actual": 31,
+                    "measurement_source": "Email platform analytics"
+                }
+            ],
+            "audiences": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "segment": "Everyday explorers",
+                    "needs": "Useful solutions that fit a busy life.",
+                    "value_proposition": "Thoughtfully made essentials that make everyday moments a little better.",
+                    "offer": "A complimentary starter guide with every order.",
+                    "key_message": "Make a little room for something good."
+                },
+                {
+                    "id": 2,
+                    "plan_id": 1,
+                    "segment": "Our growing community",
+                    "needs": "A meaningful connection with brands they trust.",
+                    "value_proposition": "A community built around shared experiences and honest conversations.",
+                    "offer": "Early access to our community collection.",
+                    "key_message": "Good things are better together."
+                }
+            ],
+            "campaigns": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "name": "The connection edit",
+                    "objective": "Start meaningful conversations through stories from our community.",
+                    "audience": "Our growing community",
+                    "channels": "Instagram, Facebook",
+                    "deliverables": "8 community stories, 3 short videos, 1 live conversation",
+                    "owner": "Creative team",
+                    "start_date": "2026-12-03",
+                    "end_date": "2026-12-26",
+                    "status": "active",
+                    "budget_cents": 6000000,
+                    "success_metrics": "Reach 20,000 people and generate 80 qualified leads."
+                },
+                {
+                    "id": 2,
+                    "plan_id": 1,
+                    "name": "A little something good",
+                    "objective": "Introduce our essentials through a considered seasonal offer.",
+                    "audience": "Everyday explorers",
+                    "channels": "Email, Website",
+                    "deliverables": "3 email newsletters, 1 landing page, 4 product features",
+                    "owner": "Growth team",
+                    "start_date": "2026-12-05",
+                    "end_date": "2026-12-27",
+                    "status": "active",
+                    "budget_cents": 4500000,
+                    "success_metrics": "Reach a 35% email open rate and 100 qualified leads."
+                },
+                {
+                    "id": 3,
+                    "plan_id": 1,
+                    "name": "Made for the moment",
+                    "objective": "Create a useful guide that brings our brand promise to life.",
+                    "audience": "New customers",
+                    "channels": "Blog, Search",
+                    "deliverables": "1 editorial guide, 4 search articles, 2 downloadable resources",
+                    "owner": "Content team",
+                    "start_date": "2026-12-08",
+                    "end_date": "2026-12-28",
+                    "status": "planned",
+                    "budget_cents": 3000000,
+                    "success_metrics": "Generate 4,000 guide views and 70 qualified leads."
+                }
+            ],
+            "activities": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "title": "Community story: small beginnings",
+                    "date": "2026-12-04",
+                    "campaign_id": 1,
+                    "channel": "Instagram",
+                    "owner": "Creative team",
+                    "description": "Share the first story from our community series.",
+                    "status": "completed"
+                },
+                {
+                    "id": 2,
+                    "plan_id": 1,
+                    "title": "The seasonal edit newsletter",
+                    "date": "2026-12-09",
+                    "campaign_id": 2,
+                    "channel": "Email",
+                    "owner": "Growth team",
+                    "description": "Introduce our seasonal essentials and offer.",
+                    "status": "completed"
+                },
+                {
+                    "id": 3,
+                    "plan_id": 1,
+                    "title": "A guide to thoughtful moments",
+                    "date": "2026-12-16",
+                    "campaign_id": 3,
+                    "channel": "Blog",
+                    "owner": "Content team",
+                    "description": "Publish the first long-form editorial guide.",
+                    "status": "in_progress"
+                },
+                {
+                    "id": 4,
+                    "plan_id": 1,
+                    "title": "Behind the scenes: made with care",
+                    "date": "2026-12-23",
+                    "campaign_id": 1,
+                    "channel": "Instagram",
+                    "owner": "Creative team",
+                    "description": "A short video about the people behind the brand.",
+                    "status": "planned"
+                },
+                {
+                    "id": 5,
+                    "plan_id": 1,
+                    "title": "A note to our community",
+                    "date": "2026-12-27",
+                    "campaign_id": 2,
+                    "channel": "Email",
+                    "owner": "Growth team",
+                    "description": "Close the month with a thank-you and a look ahead.",
+                    "status": "planned"
+                }
+            ],
+            "budget_items": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "campaign_id": 1,
+                    "channel": "Instagram, Facebook",
+                    "category": "Paid social",
+                    "planned_cents": 6000000,
+                    "actual_cents": 2850000
+                },
+                {
+                    "id": 2,
+                    "plan_id": 1,
+                    "campaign_id": 2,
+                    "channel": "Email",
+                    "category": "Email marketing",
+                    "planned_cents": 4500000,
+                    "actual_cents": 1800000
+                },
+                {
+                    "id": 3,
+                    "plan_id": 1,
+                    "campaign_id": 3,
+                    "channel": "Blog, Search",
+                    "category": "Content production",
+                    "planned_cents": 3000000,
+                    "actual_cents": 1200000
+                }
+            ],
+            "reviews": [
+                {
+                    "id": 1,
+                    "plan_id": 1,
+                    "review_date": "2026-12-28",
+                    "dependencies": "Final analytics from the growth and creative teams.",
+                    "risks": "Seasonal traffic may make conversion rates less predictable.",
+                    "decisions": "Prioritize community stories and retain budget for our strongest channel.",
+                    "lessons": "Short, useful content is generating the most meaningful conversations.",
+                    "action_items": "Review campaign results together and choose three learnings for next month."
+                }
+            ],
+            "budget": {
+                "total_cents": 15000000,
+                "planned_cents": 13500000,
+                "actual_cents": 5850000,
+                "remaining_cents": 9150000,
+                "unallocated_cents": 1500000,
+                "campaign_cents": 13500000,
+                "categories": [
+                    {
+                        "category": "Paid social",
+                        "planned_cents": 6000000,
+                        "actual_cents": 2850000
+                    },
+                    {
+                        "category": "Email marketing",
+                        "planned_cents": 4500000,
+                        "actual_cents": 1800000
+                    },
+                    {
+                        "category": "Content production",
+                        "planned_cents": 3000000,
+                        "actual_cents": 1200000
+                    }
+                ]
+            },
+            "published_at": "2026-12-24T12:44:59+00:00"
+        }
+    },
+    "exported_at": "2026-12-24T12:47:43+00:00"
+}

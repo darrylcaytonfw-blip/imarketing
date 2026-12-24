@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+# Only the front controller and static public assets can be served.
+RewriteRule ^(?:server|scripts|migrations|tests|var|node_modules)(?:/|$) - [F,L,NC]
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(?:README\.md|package(?:-lock)?\.json|router\.php)$ - [F,L,NC]
+RewriteRule ^public/[A-Za-z0-9_.-]+\.(?:js|css|svg|png|jpg|ico)$ - [L]
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^ index.php [QSA,L]
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
